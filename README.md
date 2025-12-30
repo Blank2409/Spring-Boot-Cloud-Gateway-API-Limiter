@@ -1,14 +1,6 @@
-﻿# Spring-Boot-Cloud-Gateway-API-Limiter
-#!/bin/bash
 
- =====================================================
-# Spring Boot Cloud Gateway API Limiter
-=====================================================
-A Spring Boot Cloud Gateway project that implements
- API rate limiting to control and secure incoming
- requests. Acts as a single entry point for
- microservices and prevents API abuse.
- =====================================================
+
+
 
 
 -------------------------------
@@ -84,5 +76,6 @@ mvnw.cmd spring-boot:run
  -------------------------------
  This project is intended for learning
  and demonstration purposes.
+
 
 
